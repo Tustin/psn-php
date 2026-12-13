@@ -15,7 +15,7 @@
         }
     },
     "require": {
-        "guzzlehttp/guzzle": "^7.5",
+        "guzzlehttp/guzzle": "^7.5 || ^8.0",
         "php": "^8.1",
         "tustin/haste": "^1.1",
         "nesbot/carbon": "^2.41 || ^3.0"
