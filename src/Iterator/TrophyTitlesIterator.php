@@ -15,7 +15,7 @@ class TrophyTitlesIterator extends AbstractApiIterator
 
         // $this->platforms = implode(',', $trophyTitlesFactory->getPlatforms());
 
-        $this->limit = 100;
+        $this->limit = 800;
 
         $this->access(0);
     }
